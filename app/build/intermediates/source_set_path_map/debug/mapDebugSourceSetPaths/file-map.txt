@@ -1,0 +1,23 @@
+com.example.pong.app-pngs-0 C:\Github\Test App\app\build\generated\res\pngs\debug
+com.example.pong.app-resValues-1 C:\Github\Test App\app\build\generated\res\resValues\debug
+com.example.pong.app-packageDebugResources-2 C:\Github\Test App\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.example.pong.app-packageDebugResources-3 C:\Github\Test App\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.example.pong.app-debug-4 C:\Github\Test App\app\build\intermediates\merged_res\debug\mergeDebugResources
+com.example.pong.app-debug-5 C:\Github\Test App\app\src\debug\res
+com.example.pong.app-main-6 C:\Github\Test App\app\src\main\res
+com.example.pong.app-jetified-emoji2-views-helper-1.2.0-7 C:\Users\jonpa\.gradle\caches\9.3.0\transforms\1182858d4f81162509df69e387bb2d6c\workspace\transformed\jetified-emoji2-views-helper-1.2.0\res
+com.example.pong.app-core-1.9.0-8 C:\Users\jonpa\.gradle\caches\9.3.0\transforms\18b6d934659fae2540846b4b98fcdcde\workspace\transformed\core-1.9.0\res
+com.example.pong.app-jetified-emoji2-1.2.0-9 C:\Users\jonpa\.gradle\caches\9.3.0\transforms\199905bc13593e0cff8092514892290c\workspace\transformed\jetified-emoji2-1.2.0\res
+com.example.pong.app-appcompat-1.6.1-10 C:\Users\jonpa\.gradle\caches\9.3.0\transforms\1cf87db324f82cb0565333d19c1e7fbf\workspace\transformed\appcompat-1.6.1\res
+com.example.pong.app-jetified-activity-1.6.0-11 C:\Users\jonpa\.gradle\caches\9.3.0\transforms\37966c89e70d22f4f86dbf6339503377\workspace\transformed\jetified-activity-1.6.0\res
+com.example.pong.app-jetified-lifecycle-viewmodel-savedstate-2.5.1-12 C:\Users\jonpa\.gradle\caches\9.3.0\transforms\4df05f2515b73d9574a8afb42f63480f\workspace\transformed\jetified-lifecycle-viewmodel-savedstate-2.5.1\res
+com.example.pong.app-jetified-lifecycle-process-2.4.1-13 C:\Users\jonpa\.gradle\caches\9.3.0\transforms\5b60b43292ef809442c1a12b1dac0017\workspace\transformed\jetified-lifecycle-process-2.4.1\res
+com.example.pong.app-fragment-1.3.6-14 C:\Users\jonpa\.gradle\caches\9.3.0\transforms\7a4201dc11e6992e44dc8eb1bee50a25\workspace\transformed\fragment-1.3.6\res
+com.example.pong.app-jetified-core-ktx-1.9.0-15 C:\Users\jonpa\.gradle\caches\9.3.0\transforms\7d0bd0dddead98104fce08a0c904ddef\workspace\transformed\jetified-core-ktx-1.9.0\res
+com.example.pong.app-jetified-annotation-experimental-1.3.0-16 C:\Users\jonpa\.gradle\caches\9.3.0\transforms\7ea7d0605fb7b4403ebc7bb336d9b990\workspace\transformed\jetified-annotation-experimental-1.3.0\res
+com.example.pong.app-lifecycle-livedata-core-2.5.1-17 C:\Users\jonpa\.gradle\caches\9.3.0\transforms\7ec61236e3cfda8ecc0ff1f31d7faf94\workspace\transformed\lifecycle-livedata-core-2.5.1\res
+com.example.pong.app-lifecycle-viewmodel-2.5.1-18 C:\Users\jonpa\.gradle\caches\9.3.0\transforms\9ea77c4f990a0099d35de42ab6c1a1aa\workspace\transformed\lifecycle-viewmodel-2.5.1\res
+com.example.pong.app-jetified-savedstate-1.2.0-19 C:\Users\jonpa\.gradle\caches\9.3.0\transforms\c57ecdbdc6054ade57eb235a485d5b2e\workspace\transformed\jetified-savedstate-1.2.0\res
+com.example.pong.app-jetified-appcompat-resources-1.6.1-20 C:\Users\jonpa\.gradle\caches\9.3.0\transforms\cbfb90bc1956166b3b11c8e9ebbb79a9\workspace\transformed\jetified-appcompat-resources-1.6.1\res
+com.example.pong.app-jetified-startup-runtime-1.1.1-21 C:\Users\jonpa\.gradle\caches\9.3.0\transforms\e2b4f538389d329fe5e75b274021dc9f\workspace\transformed\jetified-startup-runtime-1.1.1\res
+com.example.pong.app-lifecycle-runtime-2.5.1-22 C:\Users\jonpa\.gradle\caches\9.3.0\transforms\f80c0a1376d4a3e114ba4d4fd84bf991\workspace\transformed\lifecycle-runtime-2.5.1\res
